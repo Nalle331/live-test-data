@@ -11,17 +11,17 @@ concurrency:
 jobs:
   hamta:
     runs-on: ubuntu-latest
-    timeout-minutes: 32
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Hämta var 4:e minut i ca 28 minuter
+      - name: Hämta var 4:e minut i ca 25 minuter
         run: |
           git config user.name "candles-bot"
           git config user.email "candles-bot@users.noreply.github.com"
-          for i in 1 2 3 4 5 6 7; do
+          for i in 1 2 3 4 5 6; do
             python hamta_candles.py || true
             git add c
             git diff --cached --quiet || (git commit -m "Uppdaterade candles" && git pull --rebase -q && git push -q) || true
