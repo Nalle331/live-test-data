@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596289,
+  "updated_at": 1797596302,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1276,37 +1276,37 @@
       "ticker": "VNV.ST",
       "price": 16.719999313354492,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "WIHLBORGS": {
       "ticker": "WIHL.ST",
-      "price": 83.05000305175781,
+      "price": 83.0999984741211,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "XVIVO PERFUSION": {
       "ticker": "XVIVO.ST",
       "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.5,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797596227
+      "updated_at": 1797596302
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 42
+  "cycle": 43
 }
