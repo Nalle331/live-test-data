@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596408,
+  "updated_at": 1797596422,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -892,31 +892,31 @@
       "ticker": "ADDT-B.ST",
       "price": 339.0,
       "source": "yfinance",
-      "updated_at": 1797596347
+      "updated_at": 1797596422
     },
     "AAK": {
       "ticker": "AAK.ST",
-      "price": 188.0,
+      "price": 187.89999389648438,
       "source": "yfinance",
-      "updated_at": 1797596347
+      "updated_at": 1797596422
     },
     "AFRY": {
       "ticker": "AFRY.ST",
       "price": 132.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797596347
+      "updated_at": 1797596422
     },
     "ALLEIMA": {
       "ticker": "ALLEI.ST",
       "price": 90.0,
       "source": "yfinance",
-      "updated_at": 1797596364
+      "updated_at": 1797596422
     },
     "AMBEA": {
       "ticker": "AMBEA.ST",
-      "price": 210.8000030517578,
+      "price": 211.0,
       "source": "yfinance",
-      "updated_at": 1797596364
+      "updated_at": 1797596422
     },
     "ARJO B": {
       "ticker": "ARJO-B.ST",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 50
+  "cycle": 51
 }
