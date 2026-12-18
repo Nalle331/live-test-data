@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596391,
+  "updated_at": 1797596408,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -126,249 +126,249 @@
     },
     "ESSITY B": {
       "ticker": "ESSITY-B.ST",
-      "price": 290.5,
+      "price": 290.6000061035156,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "EVOLUTION": {
       "ticker": "EVO.ST",
-      "price": 900.0,
+      "price": 899.7999877929688,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "FABEGE": {
       "ticker": "FABG.ST",
-      "price": 72.80000305175781,
+      "price": 72.6500015258789,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "GETINGE B": {
       "ticker": "GETI-B.ST",
       "price": 290.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "H&M B": {
       "ticker": "HM-B.ST",
       "price": 169.9499969482422,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "HEXAGON B": {
       "ticker": "HEXA-B.ST",
       "price": 106.80000305175781,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "HEXPOL B": {
       "ticker": "HPOL-B.ST",
-      "price": 91.8499984741211,
+      "price": 91.80000305175781,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "HUSQVARNA B": {
       "ticker": "HUSQ-B.ST",
       "price": 31.780000686645508,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "INDUTRADE": {
       "ticker": "INDT.ST",
       "price": 266.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "INVESTOR B": {
       "ticker": "INVE-B.ST",
       "price": 414.54998779296875,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "KINNEVIK B": {
       "ticker": "KINV-B.ST",
-      "price": 75.16000366210938,
+      "price": 75.18000030517578,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "LATOUR B": {
       "ticker": "LATO-B.ST",
       "price": 214.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "LIFCO B": {
       "ticker": "LIFCO-B.ST",
       "price": 300.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "LUNDBERGS B": {
       "ticker": "LUND-B.ST",
       "price": 570.5,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "LUNDIN MINING": {
       "ticker": "LUMI.ST",
       "price": 188.35000610351562,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "MYCRONIC": {
       "ticker": "MYCR.ST",
       "price": 317.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "NCC B": {
       "ticker": "NCC-B.ST",
       "price": 195.0,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "NIBE B": {
       "ticker": "NIBE-B.ST",
       "price": 42.189998626708984,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "NORDEA": {
       "ticker": "NDA-SE.ST",
-      "price": 175.9499969482422,
+      "price": 176.0,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "NORDNET": {
       "ticker": "SAVE.ST",
-      "price": 347.79998779296875,
+      "price": 348.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "PEAB B": {
       "ticker": "PEAB-B.ST",
-      "price": 103.69999694824219,
+      "price": 103.5,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SAAB B": {
       "ticker": "SAAB-B.ST",
-      "price": 705.5999755859375,
+      "price": 705.4000244140625,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SAGAX B": {
       "ticker": "SAGA-B.ST",
       "price": 198.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SANDVIK": {
       "ticker": "SAND.ST",
       "price": 342.1000061035156,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SBB B": {
       "ticker": "SBB-B.ST",
       "price": 2.437000036239624,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SCA B": {
       "ticker": "SCA-B.ST",
       "price": 103.44999694824219,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SEB A": {
       "ticker": "SEB-A.ST",
       "price": 201.5,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SECURITAS B": {
       "ticker": "SECU-B.ST",
       "price": 163.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SINCH": {
       "ticker": "SINCH.ST",
       "price": 42.79999923706055,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SKANSKA B": {
       "ticker": "SKA-B.ST",
-      "price": 318.20001220703125,
+      "price": 318.1000061035156,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SKF B": {
       "ticker": "SKF-B.ST",
-      "price": 266.3999938964844,
+      "price": 266.5,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SWEDBANK A": {
       "ticker": "SWED-A.ST",
-      "price": 388.1000061035156,
+      "price": 388.29998779296875,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "SWEDISH ORPHAN BIOVITRUM": {
       "ticker": "SOBI.ST",
       "price": 513.5,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "TELE2 B": {
       "ticker": "TEL2-B.ST",
       "price": 167.10000610351562,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "TELIA": {
       "ticker": "TELIA.ST",
-      "price": 51.720001220703125,
+      "price": 51.7599983215332,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "TRELLEBORG B": {
       "ticker": "TREL-B.ST",
       "price": 468.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "VOLVO A": {
       "ticker": "VOLV-A.ST",
       "price": 334.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "VOLVO B": {
       "ticker": "VOLV-B.ST",
-      "price": 333.8999938964844,
+      "price": 334.0,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "VOLVO CAR B": {
       "ticker": "VOLCAR-B.ST",
-      "price": 9.045999526977539,
+      "price": 9.043999671936035,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "WALLENSTAM B": {
       "ticker": "WALL-B.ST",
       "price": 41.97999954223633,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "STORYTEL B": {
       "ticker": "STORY-B.ST",
       "price": 131.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596332
+      "updated_at": 1797596408
     },
     "PALANTIR (US)": {
       "ticker": "PLTR",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 49
+  "cycle": 50
 }
