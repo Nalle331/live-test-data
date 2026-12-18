@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797595988,
+  "updated_at": 1797596002,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1174,73 +1174,73 @@
       "ticker": "SWEC-B.ST",
       "price": 146.3000030517578,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "THULE": {
       "ticker": "THULE.ST",
       "price": 213.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "TOBII": {
       "ticker": "TOBII.ST",
       "price": 0.8999999761581421,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "VBG GROUP B": {
       "ticker": "VBG-B.ST",
       "price": 340.5,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "VITEC B": {
       "ticker": "VIT-B.ST",
       "price": 287.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "VITROLIFE": {
       "ticker": "VITR.ST",
       "price": 130.0,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "VNV GLOBAL": {
       "ticker": "VNV.ST",
       "price": 16.719999313354492,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "WIHLBORGS": {
       "ticker": "WIHL.ST",
       "price": 83.05000305175781,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "XVIVO PERFUSION": {
       "ticker": "XVIVO.ST",
       "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.69999694824219,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797595927
+      "updated_at": 1797596002
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1309,5 +1309,5 @@
       "updated_at": 1797595972
     }
   },
-  "cycle": 22
+  "cycle": 23
 }
