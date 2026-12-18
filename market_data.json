@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596332,
+  "updated_at": 1797596347,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -890,21 +890,21 @@
     },
     "ADDTECH B": {
       "ticker": "ADDT-B.ST",
-      "price": 339.20001220703125,
+      "price": 339.0,
       "source": "yfinance",
-      "updated_at": 1797596272
+      "updated_at": 1797596347
     },
     "AAK": {
       "ticker": "AAK.ST",
-      "price": 188.1999969482422,
+      "price": 188.0,
       "source": "yfinance",
-      "updated_at": 1797596289
+      "updated_at": 1797596347
     },
     "AFRY": {
       "ticker": "AFRY.ST",
       "price": 132.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797596289
+      "updated_at": 1797596347
     },
     "ALLEIMA": {
       "ticker": "ALLEI.ST",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 45
+  "cycle": 46
 }
