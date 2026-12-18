@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596483,
+  "updated_at": 1797596497,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -892,43 +892,43 @@
       "ticker": "ADDT-B.ST",
       "price": 339.0,
       "source": "yfinance",
-      "updated_at": 1797596422
+      "updated_at": 1797596497
     },
     "AAK": {
       "ticker": "AAK.ST",
       "price": 187.89999389648438,
       "source": "yfinance",
-      "updated_at": 1797596422
+      "updated_at": 1797596497
     },
     "AFRY": {
       "ticker": "AFRY.ST",
       "price": 132.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797596422
+      "updated_at": 1797596497
     },
     "ALLEIMA": {
       "ticker": "ALLEI.ST",
-      "price": 90.0,
+      "price": 90.0999984741211,
       "source": "yfinance",
-      "updated_at": 1797596422
+      "updated_at": 1797596497
     },
     "AMBEA": {
       "ticker": "AMBEA.ST",
       "price": 211.0,
       "source": "yfinance",
-      "updated_at": 1797596422
+      "updated_at": 1797596497
     },
     "ARJO B": {
       "ticker": "ARJO-B.ST",
       "price": 37.599998474121094,
       "source": "yfinance",
-      "updated_at": 1797596440
+      "updated_at": 1797596497
     },
     "ATRIUM LJUNGBERG B": {
       "ticker": "ATRLJ-B.ST",
-      "price": 27.049999237060547,
+      "price": 27.0,
       "source": "yfinance",
-      "updated_at": 1797596440
+      "updated_at": 1797596497
     },
     "BALCO": {
       "ticker": "BALCO.ST",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 55
+  "cycle": 56
 }
