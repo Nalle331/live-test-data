@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797597769,
+  "updated_at": 1797597783,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1124,115 +1124,115 @@
       "ticker": "REJL-B.ST",
       "price": 143.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SAMHALLSBYGGNADSBOLAGET": {
       "ticker": "SBB-B.ST",
-      "price": 2.430999994277954,
+      "price": 2.427000045776367,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SCANDI STANDARD": {
       "ticker": "SCST.ST",
-      "price": 174.0,
+      "price": 173.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SECTRA B": {
       "ticker": "SECT-B.ST",
       "price": 412.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SINTERCAST": {
       "ticker": "SINT.ST",
       "price": 138.0,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SKISTAR B": {
       "ticker": "SKIS-B.ST",
       "price": 196.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SOFTRONIC B": {
       "ticker": "SOF-B.ST",
       "price": 18.940000534057617,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SWECO B": {
       "ticker": "SWEC-B.ST",
       "price": 146.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "THULE": {
       "ticker": "THULE.ST",
-      "price": 213.60000610351562,
+      "price": 213.39999389648438,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "TOBII": {
       "ticker": "TOBII.ST",
       "price": 0.9049999713897705,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "VBG GROUP B": {
       "ticker": "VBG-B.ST",
       "price": 340.5,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "VITEC B": {
       "ticker": "VIT-B.ST",
       "price": 288.0,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "VITROLIFE": {
       "ticker": "VITR.ST",
       "price": 130.0,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "VNV GLOBAL": {
       "ticker": "VNV.ST",
       "price": 16.68000030517578,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "WIHLBORGS": {
       "ticker": "WIHL.ST",
-      "price": 83.0,
+      "price": 82.94999694824219,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "XVIVO PERFUSION": {
       "ticker": "XVIVO.ST",
       "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.80000305175781,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
-      "price": 65.0999984741211,
+      "price": 64.9000015258789,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 61.900001525878906,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1340,289 +1340,289 @@
       "ticker": "AKAM",
       "price": 112.45999908447266,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ALCOA (US)": {
       "ticker": "AA",
       "price": 35.30500030517578,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ALLY FINANCIAL (US)": {
       "ticker": "ALLY",
       "price": 35.935001373291016,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "AMC ENTERTAINMENT (US)": {
       "ticker": "AMC",
       "price": 3.6449999809265137,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "AMERICAN AIRLINES (US)": {
       "ticker": "AAL",
       "price": 12.020000457763672,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ANALOG DEVICES (US)": {
       "ticker": "ADI",
       "price": 363.1199951171875,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "APPLOVIN (US)": {
       "ticker": "APP",
       "price": 450.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ARCHER DANIELS (US)": {
       "ticker": "ADM",
       "price": 61.72999954223633,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "AUTODESK (US)": {
       "ticker": "ADSK",
       "price": 218.4600067138672,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "AUTOMATIC DATA (US)": {
       "ticker": "ADP",
       "price": 306.5199890136719,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "BEYOND MEAT (US)": {
       "ticker": "BYND",
       "price": 7.920000076293945,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "BIOGEN (US)": {
       "ticker": "BIIB",
       "price": 296.8800048828125,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "BLOCK (US)": {
       "ticker": "XYZ",
       "price": 73.56999969482422,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "BRISTOL MYERS (US)": {
       "ticker": "BMY",
       "price": 53.95000076293945,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CADENCE (US)": {
       "ticker": "CDNS",
       "price": 322.25,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CARNIVAL (US)": {
       "ticker": "CCL",
       "price": 29.34000015258789,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CHEWY (US)": {
       "ticker": "CHWY",
       "price": 25.690000534057617,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CHIPOTLE (US)": {
       "ticker": "CMG",
       "price": 34.60499954223633,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CLOUDFLARE (US)": {
       "ticker": "NET",
       "price": 366.2300109863281,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "COGNIZANT (US)": {
       "ticker": "CTSH",
       "price": 58.16999816894531,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "COLGATE (US)": {
       "ticker": "CL",
       "price": 94.26000213623047,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "COUPANG (US)": {
       "ticker": "CPNG",
       "price": 17.540000915527344,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "CVS (US)": {
       "ticker": "CVS",
       "price": 78.2750015258789,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DATADOG (US)": {
       "ticker": "DDOG",
       "price": 201.32000732421875,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DELTA AIR LINES (US)": {
       "ticker": "DAL",
       "price": 80.11499786376953,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DEVON ENERGY (US)": {
       "ticker": "DVN",
       "price": 39.875,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DOCUSIGN (US)": {
       "ticker": "DOCU",
       "price": 78.32499694824219,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DOORDASH (US)": {
       "ticker": "DASH",
       "price": 169.94000244140625,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DRAFTKINGS (US)": {
       "ticker": "DKNG",
       "price": 16.975000381469727,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "DUPONT (US)": {
       "ticker": "DD",
       "price": 152.1699981689453,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "EBAY (US)": {
       "ticker": "EBAY",
       "price": 99.62999725341797,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ENPHASE (US)": {
       "ticker": "ENPH",
       "price": 21.559999465942383,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "ETSY (US)": {
       "ticker": "ETSY",
       "price": 73.20999908447266,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "EXPEDIA (US)": {
       "ticker": "EXPE",
       "price": 233.6699981689453,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "FIRST SOLAR (US)": {
       "ticker": "FSLR",
       "price": 148.2100067138672,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "FORTINET (US)": {
       "ticker": "FTNT",
       "price": 179.50999450683594,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "FREEPORT-MCMORAN (US)": {
       "ticker": "FCX",
       "price": 50.5,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "GAMESTOP (US)": {
       "ticker": "GME",
       "price": 21.25,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "GLOBALFOUNDRIES (US)": {
       "ticker": "GFS",
       "price": 40.36000061035156,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "GODADDY (US)": {
       "ticker": "GDDY",
       "price": 98.8499984741211,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "GOPRO (US)": {
       "ticker": "GPRO",
       "price": 0.4666000008583069,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "HASBRO (US)": {
       "ticker": "HAS",
       "price": 115.22000122070312,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "HEWLETT PACKARD (US)": {
       "ticker": "HPE",
       "price": 47.17499923706055,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "HP (US)": {
       "ticker": "HPQ",
       "price": 28.985000610351562,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "HUMANA (US)": {
       "ticker": "HUM",
       "price": 429.3599853515625,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "INTUITIVE SURGICAL (US)": {
       "ticker": "ISRG",
       "price": 410.0899963378906,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "JD.COM (US)": {
       "ticker": "JD",
       "price": 26.360000610351562,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "JETBLUE (US)": {
       "ticker": "JBLU",
       "price": 3.3696999549865723,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "KKR (US)": {
       "ticker": "KKR",
@@ -1904,7 +1904,7 @@
       "ticker": "AFRM",
       "price": 68.55000305175781,
       "source": "yfinance",
-      "updated_at": 1797597708
+      "updated_at": 1797597783
     },
     "PURE STORAGE (US)": {
       "ticker": "PSTG",
