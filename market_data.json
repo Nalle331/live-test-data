@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596002,
+  "updated_at": 1797596016,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1244,21 +1244,21 @@
     },
     "OMXS30": {
       "ticker": "^OMX",
-      "price": 3272.041015625,
+      "price": 3271.298828125,
       "source": "yfinance",
-      "updated_at": 1797595941
+      "updated_at": 1797596016
     },
     "VIX (US)": {
       "ticker": "^VIX",
-      "price": 20.770000457763672,
+      "price": 20.760000228881836,
       "source": "yfinance",
-      "updated_at": 1797595941
+      "updated_at": 1797596016
     },
     "OMX STOCKHOLM PI": {
       "ticker": "^OMXSPI",
-      "price": 1151.2076416015625,
+      "price": 1150.951416015625,
       "source": "yfinance",
-      "updated_at": 1797595941
+      "updated_at": 1797596016
     },
     "AT&T (US)": {
       "ticker": "T",
@@ -1309,5 +1309,5 @@
       "updated_at": 1797595972
     }
   },
-  "cycle": 23
+  "cycle": 24
 }
