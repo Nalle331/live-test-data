@@ -1,374 +1,374 @@
 {
-  "updated_at": 1797597123,
+  "updated_at": 1797597137,
   "prices_usd": {
     "NVDA": 136.29
   },
   "stocks": {
     "ABB": {
       "ticker": "ABB.ST",
-      "price": 840.7999877929688,
+      "price": 841.2000122070312,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ALFA LAVAL": {
       "ticker": "ALFA.ST",
       "price": 533.4000244140625,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ASSA ABLOY B": {
       "ticker": "ASSA-B.ST",
       "price": 389.5,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ASTRAZENECA": {
       "ticker": "AZN.ST",
-      "price": 1851.0,
+      "price": 1852.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ATLAS COPCO A": {
       "ticker": "ATCO-A.ST",
-      "price": 190.35000610351562,
+      "price": 190.4499969482422,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ATLAS COPCO B": {
       "ticker": "ATCO-B.ST",
-      "price": 168.10000610351562,
+      "price": 168.14999389648438,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "AUTOLIV": {
       "ticker": "ALIV-SDB.ST",
       "price": 1195.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "AXFOOD": {
       "ticker": "AXFO.ST",
       "price": 278.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "BEIJER REF B": {
       "ticker": "BEIJ-B.ST",
       "price": 174.10000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "BOLIDEN": {
       "ticker": "BOL.ST",
-      "price": 443.0,
+      "price": 442.8999938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "CASTELLUM": {
       "ticker": "CAST.ST",
       "price": 139.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "CLAS OHLSON B": {
       "ticker": "CLAS-B.ST",
       "price": 519.5,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "DOMETIC": {
       "ticker": "DOM.ST",
       "price": 23.979999542236328,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ELECTROLUX B": {
       "ticker": "ELUX-B.ST",
       "price": 28.079999923706055,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ELEKTA B": {
       "ticker": "EKTA-B.ST",
       "price": 58.04999923706055,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "EMBRACER B": {
       "ticker": "EMBRAC-B.ST",
       "price": 103.30000305175781,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ENEA": {
       "ticker": "ENEA.ST",
       "price": 59.29999923706055,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "EPIROC A": {
       "ticker": "EPI-A.ST",
-      "price": 233.10000610351562,
+      "price": 233.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "EQT": {
       "ticker": "EQT.ST",
-      "price": 295.6000061035156,
+      "price": 295.5,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ERICSSON B": {
       "ticker": "ERIC-B.ST",
-      "price": 107.80000305175781,
+      "price": 107.75,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ESSITY B": {
       "ticker": "ESSITY-B.ST",
       "price": 290.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "EVOLUTION": {
       "ticker": "EVO.ST",
-      "price": 898.7999877929688,
+      "price": 898.5999755859375,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "FABEGE": {
       "ticker": "FABG.ST",
       "price": 72.5999984741211,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "GETINGE B": {
       "ticker": "GETI-B.ST",
       "price": 290.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "H&M B": {
       "ticker": "HM-B.ST",
       "price": 170.10000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "HEXAGON B": {
       "ticker": "HEXA-B.ST",
-      "price": 106.80000305175781,
+      "price": 106.8499984741211,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "HEXPOL B": {
       "ticker": "HPOL-B.ST",
       "price": 92.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "HUSQVARNA B": {
       "ticker": "HUSQ-B.ST",
       "price": 31.770000457763672,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "INDUTRADE": {
       "ticker": "INDT.ST",
       "price": 266.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "INVESTOR B": {
       "ticker": "INVE-B.ST",
-      "price": 414.6000061035156,
+      "price": 414.6499938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "KINNEVIK B": {
       "ticker": "KINV-B.ST",
       "price": 75.16000366210938,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "LATOUR B": {
       "ticker": "LATO-B.ST",
-      "price": 214.5,
+      "price": 214.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "LIFCO B": {
       "ticker": "LIFCO-B.ST",
       "price": 300.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "LUNDBERGS B": {
       "ticker": "LUND-B.ST",
       "price": 570.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "LUNDIN MINING": {
       "ticker": "LUMI.ST",
       "price": 188.25,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "MYCRONIC": {
       "ticker": "MYCR.ST",
-      "price": 317.20001220703125,
+      "price": 317.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NCC B": {
       "ticker": "NCC-B.ST",
       "price": 194.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NIBE B": {
       "ticker": "NIBE-B.ST",
-      "price": 42.20000076293945,
+      "price": 42.209999084472656,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NORDEA": {
       "ticker": "NDA-SE.ST",
       "price": 175.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NORDNET": {
       "ticker": "SAVE.ST",
       "price": 348.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "PEAB B": {
       "ticker": "PEAB-B.ST",
       "price": 103.4000015258789,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SAAB B": {
       "ticker": "SAAB-B.ST",
-      "price": 711.0999755859375,
+      "price": 712.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SAGAX B": {
       "ticker": "SAGA-B.ST",
       "price": 198.39999389648438,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SANDVIK": {
       "ticker": "SAND.ST",
-      "price": 341.79998779296875,
+      "price": 341.70001220703125,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SBB B": {
       "ticker": "SBB-B.ST",
       "price": 2.430999994277954,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SCA B": {
       "ticker": "SCA-B.ST",
       "price": 103.55000305175781,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SEB A": {
       "ticker": "SEB-A.ST",
-      "price": 201.3000030517578,
+      "price": 201.39999389648438,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SECURITAS B": {
       "ticker": "SECU-B.ST",
       "price": 163.5,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SINCH": {
       "ticker": "SINCH.ST",
       "price": 42.75,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SKANSKA B": {
       "ticker": "SKA-B.ST",
       "price": 318.0,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SKF B": {
       "ticker": "SKF-B.ST",
-      "price": 266.1000061035156,
+      "price": 266.29998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SWEDBANK A": {
       "ticker": "SWED-A.ST",
       "price": 387.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "SWEDISH ORPHAN BIOVITRUM": {
       "ticker": "SOBI.ST",
       "price": 513.5,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "TELE2 B": {
       "ticker": "TEL2-B.ST",
-      "price": 167.14999389648438,
+      "price": 167.10000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "TELIA": {
       "ticker": "TELIA.ST",
       "price": 51.779998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "TRELLEBORG B": {
       "ticker": "TREL-B.ST",
       "price": 468.6000061035156,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "VOLVO A": {
       "ticker": "VOLV-A.ST",
-      "price": 334.0,
+      "price": 334.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "VOLVO B": {
       "ticker": "VOLV-B.ST",
-      "price": 333.79998779296875,
+      "price": 333.8999938964844,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "VOLVO CAR B": {
       "ticker": "VOLCAR-B.ST",
-      "price": 9.043999671936035,
+      "price": 9.050000190734863,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "WALLENSTAM B": {
       "ticker": "WALL-B.ST",
       "price": 41.97999954223633,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "STORYTEL B": {
       "ticker": "STORY-B.ST",
       "price": 131.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "PALANTIR (US)": {
       "ticker": "PLTR",
@@ -1826,67 +1826,67 @@
       "ticker": "AAPL",
       "price": 328.70001220703125,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "MICROSOFT (US)": {
       "ticker": "MSFT",
       "price": 439.510009765625,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NVIDIA (US)": {
       "ticker": "NVDA",
       "price": 137.97000122070312,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "AMAZON (US)": {
       "ticker": "AMZN",
       "price": 259.6000061035156,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "ALPHABET (US)": {
       "ticker": "GOOGL",
       "price": 279.8500061035156,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "META (US)": {
       "ticker": "META",
       "price": 703.8400268554688,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "TESLA (US)": {
       "ticker": "TSLA",
       "price": 376.0950012207031,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "BROADCOM (US)": {
       "ticker": "AVGO",
       "price": 389.04998779296875,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "NETFLIX (US)": {
       "ticker": "NFLX",
       "price": 60.4900016784668,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "AMD (US)": {
       "ticker": "AMD",
       "price": 507.2699890136719,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "COSTCO (US)": {
       "ticker": "COST",
       "price": 1019.4000244140625,
       "source": "yfinance",
-      "updated_at": 1797597063
+      "updated_at": 1797597137
     },
     "BERKSHIRE HATHAWAY (US)": {
       "ticker": "BRK.B",
