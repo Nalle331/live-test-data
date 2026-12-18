@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797597010,
+  "updated_at": 1797597024,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -890,123 +890,123 @@
     },
     "ADDTECH B": {
       "ticker": "ADDT-B.ST",
-      "price": 339.20001220703125,
+      "price": 339.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "AAK": {
       "ticker": "AAK.ST",
       "price": 187.89999389648438,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "AFRY": {
       "ticker": "AFRY.ST",
       "price": 132.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "ALLEIMA": {
       "ticker": "ALLEI.ST",
-      "price": 90.07499694824219,
+      "price": 90.0999984741211,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "AMBEA": {
       "ticker": "AMBEA.ST",
       "price": 211.0,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "ARJO B": {
       "ticker": "ARJO-B.ST",
       "price": 37.619998931884766,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "ATRIUM LJUNGBERG B": {
       "ticker": "ATRLJ-B.ST",
       "price": 27.0,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BALCO": {
       "ticker": "BALCO.ST",
       "price": 13.25,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BILIA": {
       "ticker": "BILI-A.ST",
       "price": 151.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BIOGAIA B": {
       "ticker": "BIOG-B.ST",
       "price": 120.9000015258789,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BONAVA B": {
       "ticker": "BONAV-B.ST",
       "price": 7.869999885559082,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BRAVIDA": {
       "ticker": "BRAV.ST",
       "price": 154.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BUFAB": {
       "ticker": "BUFAB.ST",
       "price": 129.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "BURE EQUITY": {
       "ticker": "BURE.ST",
       "price": 328.6000061035156,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "CAMURUS": {
       "ticker": "CAMX.ST",
       "price": 827.5,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "CATELLA": {
       "ticker": "CAT-B.ST",
       "price": 13.640000343322754,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "CELLAVISION": {
       "ticker": "CEVI.ST",
       "price": 232.5,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "CIBUS NORDIC": {
       "ticker": "CIBUS.ST",
       "price": 135.0500030517578,
       "source": "yfinance",
-      "updated_at": 1797596948
+      "updated_at": 1797597024
     },
     "COOR": {
       "ticker": "COOR.ST",
       "price": 55.349998474121094,
       "source": "yfinance",
-      "updated_at": 1797596965
+      "updated_at": 1797597024
     },
     "CTT SYSTEMS": {
       "ticker": "CTT.ST",
       "price": 169.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797596965
+      "updated_at": 1797597024
     },
     "DUNI": {
       "ticker": "DUNI.ST",
@@ -1908,5 +1908,5 @@
       "updated_at": 1797596977
     }
   },
-  "cycle": 90
+  "cycle": 91
 }
