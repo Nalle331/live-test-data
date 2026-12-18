@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596633,
+  "updated_at": 1797596648,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -892,61 +892,61 @@
       "ticker": "ADDT-B.ST",
       "price": 339.0,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "AAK": {
       "ticker": "AAK.ST",
       "price": 188.0,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "AFRY": {
       "ticker": "AFRY.ST",
       "price": 132.6999969482422,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "ALLEIMA": {
       "ticker": "ALLEI.ST",
-      "price": 90.0999984741211,
+      "price": 90.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "AMBEA": {
       "ticker": "AMBEA.ST",
       "price": 211.0,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "ARJO B": {
       "ticker": "ARJO-B.ST",
       "price": 37.599998474121094,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "ATRIUM LJUNGBERG B": {
       "ticker": "ATRLJ-B.ST",
       "price": 27.0,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "BALCO": {
       "ticker": "BALCO.ST",
       "price": 13.25,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "BILIA": {
       "ticker": "BILI-A.ST",
       "price": 152.0,
       "source": "yfinance",
-      "updated_at": 1797596572
+      "updated_at": 1797596648
     },
     "BIOGAIA B": {
       "ticker": "BIOG-B.ST",
       "price": 120.80000305175781,
       "source": "yfinance",
-      "updated_at": 1797596590
+      "updated_at": 1797596648
     },
     "BONAVA B": {
       "ticker": "BONAV-B.ST",
@@ -1851,5 +1851,5 @@
       "updated_at": 1797596602
     }
   },
-  "cycle": 65
+  "cycle": 66
 }
