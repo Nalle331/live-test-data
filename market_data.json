@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596214,
+  "updated_at": 1797596227,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1204,49 +1204,49 @@
       "ticker": "VIT-B.ST",
       "price": 287.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "VITROLIFE": {
       "ticker": "VITR.ST",
       "price": 130.0,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "VNV GLOBAL": {
       "ticker": "VNV.ST",
       "price": 16.719999313354492,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "WIHLBORGS": {
       "ticker": "WIHL.ST",
       "price": 83.05000305175781,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "XVIVO PERFUSION": {
       "ticker": "XVIVO.ST",
       "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.5,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797596152
+      "updated_at": 1797596227
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1351,5 +1351,5 @@
       "updated_at": 1797596197
     }
   },
-  "cycle": 37
+  "cycle": 38
 }
