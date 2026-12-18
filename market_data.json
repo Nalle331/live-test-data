@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596440,
+  "updated_at": 1797596452,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1300,13 +1300,13 @@
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797596377
+      "updated_at": 1797596452
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797596377
+      "updated_at": 1797596452
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 52
+  "cycle": 53
 }
