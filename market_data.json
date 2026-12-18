@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596364,
+  "updated_at": 1797596377,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1288,25 +1288,25 @@
       "ticker": "XVIVO.ST",
       "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797596302
+      "updated_at": 1797596377
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.5,
       "source": "yfinance",
-      "updated_at": 1797596302
+      "updated_at": 1797596377
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797596302
+      "updated_at": 1797596377
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797596302
+      "updated_at": 1797596377
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1425,5 +1425,5 @@
       "stale": true
     }
   },
-  "cycle": 47
+  "cycle": 48
 }
