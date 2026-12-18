@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797595913,
+  "updated_at": 1797595927,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -1158,87 +1158,87 @@
     },
     "SKISTAR B": {
       "ticker": "SKIS-B.ST",
-      "price": 197.1999969482422,
+      "price": 197.5,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "SOFTRONIC B": {
       "ticker": "SOF-B.ST",
       "price": 18.959999084472656,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "SWECO B": {
       "ticker": "SWEC-B.ST",
       "price": 146.3000030517578,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "THULE": {
       "ticker": "THULE.ST",
       "price": 213.8000030517578,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "TOBII": {
       "ticker": "TOBII.ST",
-      "price": 0.9045000076293945,
+      "price": 0.8999999761581421,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "VBG GROUP B": {
       "ticker": "VBG-B.ST",
       "price": 340.5,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "VITEC B": {
       "ticker": "VIT-B.ST",
-      "price": 288.3999938964844,
+      "price": 287.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "VITROLIFE": {
       "ticker": "VITR.ST",
       "price": 130.0,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "VNV GLOBAL": {
       "ticker": "VNV.ST",
       "price": 16.719999313354492,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "WIHLBORGS": {
       "ticker": "WIHL.ST",
       "price": 83.05000305175781,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "XVIVO PERFUSION": {
       "ticker": "XVIVO.ST",
-      "price": 194.10000610351562,
+      "price": 194.0,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "ZINZINO B": {
       "ticker": "ZZ-B.ST",
       "price": 126.69999694824219,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "CLOETTA B": {
       "ticker": "CLA-B.ST",
       "price": 65.1500015258789,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "SYNSAM": {
       "ticker": "SYNSAM.ST",
       "price": 62.0,
       "source": "yfinance",
-      "updated_at": 1797595852
+      "updated_at": 1797595927
     },
     "OMXS30": {
       "ticker": "^OMX",
@@ -1295,5 +1295,5 @@
       "updated_at": 1797595897
     }
   },
-  "cycle": 17
+  "cycle": 18
 }
