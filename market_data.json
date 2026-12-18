@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797596616,
+  "updated_at": 1797596633,
   "prices_usd": {
     "NVDA": 136.29
   },
@@ -162,213 +162,213 @@
     },
     "HEXPOL B": {
       "ticker": "HPOL-B.ST",
-      "price": 91.80000305175781,
+      "price": 91.8499984741211,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "HUSQVARNA B": {
       "ticker": "HUSQ-B.ST",
       "price": 31.770000457763672,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "INDUTRADE": {
       "ticker": "INDT.ST",
-      "price": 266.6000061035156,
+      "price": 266.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "INVESTOR B": {
       "ticker": "INVE-B.ST",
-      "price": 414.45001220703125,
+      "price": 414.54998779296875,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "KINNEVIK B": {
       "ticker": "KINV-B.ST",
-      "price": 75.13999938964844,
+      "price": 75.16000366210938,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "LATOUR B": {
       "ticker": "LATO-B.ST",
       "price": 214.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "LIFCO B": {
       "ticker": "LIFCO-B.ST",
-      "price": 300.6000061035156,
+      "price": 300.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "LUNDBERGS B": {
       "ticker": "LUND-B.ST",
-      "price": 570.5,
+      "price": 570.0,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "LUNDIN MINING": {
       "ticker": "LUMI.ST",
-      "price": 188.35000610351562,
+      "price": 188.10000610351562,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "MYCRONIC": {
       "ticker": "MYCR.ST",
-      "price": 317.79998779296875,
+      "price": 317.3999938964844,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "NCC B": {
       "ticker": "NCC-B.ST",
       "price": 194.89999389648438,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "NIBE B": {
       "ticker": "NIBE-B.ST",
-      "price": 42.18000030517578,
+      "price": 42.189998626708984,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "NORDEA": {
       "ticker": "NDA-SE.ST",
-      "price": 176.0,
+      "price": 175.85000610351562,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "NORDNET": {
       "ticker": "SAVE.ST",
       "price": 348.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "PEAB B": {
       "ticker": "PEAB-B.ST",
       "price": 103.5,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SAAB B": {
       "ticker": "SAAB-B.ST",
-      "price": 705.2000122070312,
+      "price": 704.9000244140625,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SAGAX B": {
       "ticker": "SAGA-B.ST",
       "price": 198.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SANDVIK": {
       "ticker": "SAND.ST",
       "price": 341.8999938964844,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SBB B": {
       "ticker": "SBB-B.ST",
-      "price": 2.437000036239624,
+      "price": 2.430999994277954,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SCA B": {
       "ticker": "SCA-B.ST",
-      "price": 103.4000015258789,
+      "price": 103.44999694824219,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SEB A": {
       "ticker": "SEB-A.ST",
-      "price": 201.3000030517578,
+      "price": 201.1999969482422,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SECURITAS B": {
       "ticker": "SECU-B.ST",
-      "price": 163.5,
+      "price": 163.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SINCH": {
       "ticker": "SINCH.ST",
       "price": 42.779998779296875,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SKANSKA B": {
       "ticker": "SKA-B.ST",
-      "price": 318.1000061035156,
+      "price": 318.0,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SKF B": {
       "ticker": "SKF-B.ST",
       "price": 266.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SWEDBANK A": {
       "ticker": "SWED-A.ST",
-      "price": 388.0,
+      "price": 387.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "SWEDISH ORPHAN BIOVITRUM": {
       "ticker": "SOBI.ST",
       "price": 513.5,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "TELE2 B": {
       "ticker": "TEL2-B.ST",
-      "price": 167.14999389648438,
+      "price": 167.0500030517578,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "TELIA": {
       "ticker": "TELIA.ST",
       "price": 51.7400016784668,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "TRELLEBORG B": {
       "ticker": "TREL-B.ST",
       "price": 468.79998779296875,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "VOLVO A": {
       "ticker": "VOLV-A.ST",
       "price": 334.20001220703125,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "VOLVO B": {
       "ticker": "VOLV-B.ST",
-      "price": 334.0,
+      "price": 333.8999938964844,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "VOLVO CAR B": {
       "ticker": "VOLCAR-B.ST",
-      "price": 9.045999526977539,
+      "price": 9.053999900817871,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "WALLENSTAM B": {
       "ticker": "WALL-B.ST",
       "price": 42.02000045776367,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "STORYTEL B": {
       "ticker": "STORY-B.ST",
       "price": 131.60000610351562,
       "source": "yfinance",
-      "updated_at": 1797596557
+      "updated_at": 1797596633
     },
     "PALANTIR (US)": {
       "ticker": "PLTR",
@@ -1851,5 +1851,5 @@
       "updated_at": 1797596602
     }
   },
-  "cycle": 64
+  "cycle": 65
 }
