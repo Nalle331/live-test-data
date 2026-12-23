@@ -17,6 +17,16 @@ def hamta(sym):
             continue
         lokal = datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d %H:%M")
         rader.append({"t": lokal, "o": round(o, 4), "h": round(h, 4), "l": round(l, 4), "c": round(c, 4), "v": (q.get("volume") or [None] * (i + 1))[i]})
+    # Yahoo slutar ibland skicka nya staplar för svenska aktier, men "senaste kurs" i meta är ändå färsk.
+    # Lägg då till senaste kursen som en extra stapel så att botarna ser dagens riktiga kurs.
+    try:
+        mt = d["meta"].get("regularMarketTime"); mp = d["meta"].get("regularMarketPrice")
+        if mt and mp:
+            lm = datetime.fromtimestamp(mt + off, timezone.utc).strftime("%Y-%m-%d %H:%M")
+            if not rader or lm > rader[-1]["t"]:
+                rader.append({"t": lm, "o": round(mp, 4), "h": round(mp, 4), "l": round(mp, 4), "c": round(mp, 4), "v": None})
+    except Exception:
+        pass
     dagar = {}
     for r in rader:
         k = r["t"][:10]

@@ -1,7 +1,7 @@
 name: Hämta candlesticks
 on:
   schedule:
-    - cron: "3,33 6-21 * * 1-5"
+    - cron: "3,18,33,48 6-21 * * 1-5"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,13 +17,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Hämta var 4:e minut i ca 25 minuter
+      - name: Hämta ungefär var 3:e minut i ca 27 minuter
         run: |
           git config user.name "candles-bot"
           git config user.email "candles-bot@users.noreply.github.com"
-          for i in 1 2 3 4 5 6; do
-            python hamta_candles.py || true
+          for i in 1 2 3 4 5 6 7 8; do
+            timeout 300 python hamta_candles.py || true
             git add c
             git diff --cached --quiet || (git commit -m "Uppdaterade candles" && git pull --rebase -q && git push -q) || true
-            sleep 240
+            sleep 90
           done
