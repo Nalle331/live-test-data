@@ -1,5 +1,5 @@
 {
-"uppdaterad": "2026-12-24 18:19 UTC",
+"uppdaterad": "2026-12-24 18:23 UTC",
 "aktier": {
 "ABB": "ABB",
 "ALFA LAVAL": "ALFA_LAVAL",
@@ -309,7 +309,6 @@
 "REGENERON (US)": "REGENERON_US",
 "RIVIAN (US)": "RIVIAN_US",
 "ROKU (US)": "ROKU_US",
-"ROSS STORES (US)": "ROSS_STORES_US",
 "SEAGATE (US)": "SEAGATE_US",
 "SIRIUS XM (US)": "SIRIUS_XM_US",
 "SKYWORKS (US)": "SKYWORKS_US",
@@ -374,6 +373,7 @@
 "TRIGON: HTTP Error 404: Not Found",
 "OSCAR PROPERTIES: HTTP Error 404: Not Found",
 "ASTRA SPACE (US): HTTP Error 404: Not Found",
+"ROSS STORES (US): HTTP Error 500: INKApi Error",
 "SPLUNK (US): HTTP Error 404: Not Found",
 "US STEEL (US): HTTP Error 404: Not Found"
 ]
