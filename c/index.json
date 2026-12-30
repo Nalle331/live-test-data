@@ -1,5 +1,5 @@
 {
-"uppdaterad": "2026-12-30 13:25 UTC",
+"uppdaterad": "2026-12-30 13:30 UTC",
 "aktier": {
 "ABB": "ABB",
 "ALFA LAVAL": "ALFA_LAVAL",
@@ -12,7 +12,6 @@
 "BEIJER REF B": "BEIJER_REF_B",
 "BOLIDEN": "BOLIDEN",
 "CASTELLUM": "CASTELLUM",
-"CLAS OHLSON B": "CLAS_OHLSON_B",
 "DOMETIC": "DOMETIC",
 "ELECTROLUX B": "ELECTROLUX_B",
 "ELEKTA B": "ELEKTA_B",
@@ -356,6 +355,7 @@
 "OMX STOCKHOLM PI": "OMX_STOCKHOLM_PI"
 },
 "fel": [
+"CLAS OHLSON B: <urlopen error _ssl.c:994: The handshake operation timed out",
 "ICA GRUPPEN: HTTP Error 404: Not Found",
 "HEXAGON COMPOSITES: HTTP Error 404: Not Found",
 "KINDRED: HTTP Error 404: Not Found",
