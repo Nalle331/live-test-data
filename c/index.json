@@ -1,5 +1,5 @@
 {
-"uppdaterad": "2026-12-31 19:06 UTC",
+"uppdaterad": "2026-12-31 19:11 UTC",
 "aktier": {
 "ABB": "ABB",
 "ALFA LAVAL": "ALFA_LAVAL",
@@ -15,7 +15,6 @@
 "CLAS OHLSON B": "CLAS_OHLSON_B",
 "DOMETIC": "DOMETIC",
 "ELECTROLUX B": "ELECTROLUX_B",
-"ELEKTA B": "ELEKTA_B",
 "EMBRACER B": "EMBRACER_B",
 "ENEA": "ENEA",
 "EPIROC A": "EPIROC_A",
@@ -356,6 +355,7 @@
 "OMX STOCKHOLM PI": "OMX_STOCKHOLM_PI"
 },
 "fel": [
+"ELEKTA B: The read operation timed out",
 "ICA GRUPPEN: HTTP Error 404: Not Found",
 "HEXAGON COMPOSITES: HTTP Error 404: Not Found",
 "KINDRED: HTTP Error 404: Not Found",
